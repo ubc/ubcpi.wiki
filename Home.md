@@ -4,8 +4,7 @@ The UBC Peer Instruction (UBCPI) tool is designed to allow students to learn by 
 
 * [Enabling the UBCPI Tool for your course](https://github.com/ubc/ubcpi/wiki/Enabling-the-UBCPI-Tool-for-your-course)
 * [Adding the UBCPI Tool to your course](https://github.com/ubc/ubcpi/wiki/Adding-the-UBCPI-Tool-to-your-course)
-* Adding an image to a question
-* Adding an image to an option
+* [Adding an image to a question or option](https://github.com/ubc/ubcpi/wiki/Adding-an-image-to-a-question)
 * The available algorithms
 * Overview of student process through the PI tool
 * Statistics
