@@ -16,4 +16,4 @@ i.e. it should look something like `["ubcpi"]`
 
 If, however, you already have a module within that list, then you will need to add a comma, then "ubcpi" within the square brackets. i.e. it should look something like `["othermodule","another","ubcpi"]`
 
-Click `save` towards the bottom of the screen and you're done. The UBCPI Tool is now available for you to use in your course.
+Click `save` towards the bottom of the screen and you're done. The UBCPI Tool is now available for you to use in your course. [Now go ahead and add it as a component to a unit in your course](https://github.com/ubc/ubcpi/wiki/Adding-the-UBCPI-Tool-to-your-course)
