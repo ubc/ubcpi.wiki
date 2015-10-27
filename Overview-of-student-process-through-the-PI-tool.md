@@ -6,4 +6,4 @@ They are then given the opportunity to adjust their response based on the inform
 
 Here's a crude animated gif of the process.
 
-![Anigif/screencast of the flow for a student through the PI Tool](http://blogs.ubc.ca/richardtape/files/2015/05/student.gif)
+![Anigif/screencast of the flow for a student through the PI Tool](http://blogs.ubc.ca/richardtape/files/2015/10/student-view-ubcpi.gif)
